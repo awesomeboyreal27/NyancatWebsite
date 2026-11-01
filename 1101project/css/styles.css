@@ -1,0 +1,402 @@
+/* =====================================
+   NYAN CAT CAFE
+   Pink, Rainbow & Pixel-Art Theme
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Press+Start+2P&display=swap');
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Fredoka', sans-serif;
+    background: #fff0fa;
+    color: #65366e;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+/* =====================================
+   HEADER / NAVIGATION
+===================================== */
+
+.header {
+    width: 100%;
+    min-height: 65px;
+    padding: 12px 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(
+        180deg,
+        #ffc0e5,
+        #ff9ed7
+    );
+    border-bottom: 5px solid #fff;
+    box-shadow: 0 5px 0 #e97bc3;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-family: 'Press Start 2P', cursive;
+    color: #fff;
+    font-size: 25px;
+    line-height: 1.8;
+    text-shadow:
+        3px 3px #ff65b9,
+        5px 5px #bd63c8;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.navbar a {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 600;
+    text-shadow: 1px 2px #e77cba;
+}
+
+.navbar a:hover {
+    color: #fff9a8;
+    transform: translateY(-3px);
+}
+
+.order-btn {
+    background: #fff0a8;
+    color: #a95791;
+    padding: 13px 20px;
+    border: 3px solid white;
+    border-radius: 25px;
+    font-weight: 700;
+    box-shadow: 0 5px #e78ac1;
+}
+
+.order-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 620px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: relative;
+    overflow: hidden;
+
+    background-image: url("../images/nyan-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-family: 'Press Start 2P', cursive;
+    color: #fff;
+    font-size: clamp(28px, 4vw, 52px);
+    line-height: 1.6;
+    margin-bottom: 25px;
+
+    text-shadow:
+        4px 4px #ff79c6,
+        8px 8px #ad69d4,
+        0 0 20px #ffc5ee;
+}
+
+.tagline {
+    color: #fff6a8;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    text-shadow: 2px 3px #a66bb6;
+}
+
+.hero p {
+    color: white;
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 35px;
+    text-shadow: 1px 2px #8761ad;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 17px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: 700;
+    border: 3px solid white;
+    background: #ff8dce;
+    color: white;
+
+    box-shadow:
+        0 6px #c65da8,
+        0 0 18px #ffc4ec;
+}
+
+.hero-buttons .btn:nth-child(2) {
+    background: #b99afa;
+    box-shadow:
+        0 6px #8e70c9,
+        0 0 18px #e1caff;
+}
+
+.btn:hover {
+    transform: translateY(-5px) scale(1.04);
+    filter: brightness(1.08);
+}
+
+/* =====================================
+   FEATURE CARDS
+===================================== */
+
+.features {
+    padding: 75px 6%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+
+    background:
+        radial-gradient(
+            circle at 15% 20%,
+            #ffe0f4,
+            transparent 40%
+        ),
+        #fff2fc;
+}
+
+.feature-card {
+    background: white;
+    border: 5px solid #ffc5eb;
+    border-radius: 25px;
+    padding: 35px 20px;
+    min-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    box-shadow: 0 9px 0 #f5b1e0;
+    transition: 0.3s ease;
+}
+
+.feature-card:nth-child(2) {
+    border-color: #d8c3ff;
+    box-shadow: 0 9px 0 #c7aeed;
+}
+
+.feature-card:nth-child(3) {
+    border-color: #bce9ff;
+    box-shadow: 0 9px 0 #a2d7f3;
+}
+
+.feature-card:nth-child(4) {
+    border-color: #ffe3a4;
+    box-shadow: 0 9px 0 #f3d18c;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+}
+
+.feature-card h2 {
+    color: #db6eb9;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.feature-card p {
+    color: #8c7199;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.card-btn {
+    background: #ffaddd;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 25px;
+    border: 3px solid #fff;
+    font-weight: 700;
+    box-shadow: 0 4px #e58ec6;
+}
+
+.card-btn:hover {
+    background: #c6a2f3;
+    transform: scale(1.06);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background: linear-gradient(
+        180deg,
+        #ffc5e9,
+        #f6a7db,
+        #e6a6ed
+    );
+
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 6px solid white;
+}
+
+.footer h1 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 22px;
+    line-height: 1.8;
+    color: white;
+    margin-bottom: 25px;
+
+    text-shadow:
+        3px 3px #df79bb,
+        5px 5px #a97cc9;
+}
+.footer h2 {
+    color: #e64bc7;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.footer a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 8px;
+    background: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    padding: 10px;
+    box-shadow: 0 5px #d68ebd;
+}
+
+.footer a:hover {
+    transform: translateY(-5px) rotate(8deg);
+}
+
+.footer-btn {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes twinkle {
+    from {
+        opacity: 0.35;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1050px) {
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 80px 6%;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .tagline {
+        font-size: 21px;
+    }
+
+    .hero::after {
+        opacity: 0.2;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer h1 {
+        font-size: 16px;
+    }
+
+
+
+}
