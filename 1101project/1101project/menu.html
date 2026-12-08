@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles2.css">
+    <title>Nyan Cat Cafe - Menu</title>
+    <script src="js/script2.js" defer></script>
+</head>
+<body>
+     <!-- Header -->
+    <header class="header">
+        <div class="logo">Nyan Cat Cafe</div>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="events.html">Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <a href="menu.html" class="order-btn">Order Online</a>
+    <!--Cart Button-->
+        <div class="cart-container"> 
+           <a class="cart-button" id="cartButton" href="cart.html">🛒</a>
+           <!-- <a class="cart-button" id="cartButton" href="#">🛒</a> -->
+        </div>
+    </header>
+<main>
+    <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>NyanCat Cafe Menu</h1>
+
+                <h2 class="tagline">Out of the choices, pick your favorite!</h2>
+
+                <p>
+                    Explore our choices of nyantastic dishes, and drinks!
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="contact.html" class="btn">Make a Reservation</a>
+                </div>
+            </div>
+        </section>
+        <section class="features">
+            <div class="feature-card">
+                <h2>Cat burger</h2>
+                <p>
+                    Enjoy addorbale cat burger with your friends! (not real cat, of course!)
+                </p>
+                <button class="card-btn" id="button1">
+                    View Calories!
+                </button>
+            </div>
+            <div class="feature-card">
+                <h2>Cat sandwich</h2>
+                <p>
+                    not feeling a burger?  dig into our cat sandwich! it's just as good!
+                </p>
+                <button class="card-btn" id="button2">
+                    View Calories!
+                </button>
+            </div>
+            <div class="feature-card">
+                <h2>Cat Coffee</h2>
+                <p>
+                    to wash everything down, try our cat coffee! it's purrfect for any time of day!
+                </p>
+                <button class="card-btn" id="button3">
+                    View Calories!
+                </button>
+            </div>
+            <div class="feature-card">
+                <h2>Nyan Cat Donut</h2>
+                <p>
+                    and to finish it off, try our nyan cat donut! it's a sweet treat to fulfill your sweet tooth! meow ;3
+                </p>
+                <button class="card-btn" id="button4">
+                    View Calories!
+                </button>
+            </div>
+        </section>
+ 
+ 
+
+        <!-- Cat Burger Section -->
+        <section id="catBurger">
+
+            <h1 class="section-title">Cat Burger</h1> 
+            
+            <div class="product-grid">
+  
+            <div class="product-card">
+                <img src="images/Burger1.jpg" alt="A cat Burger">
+                <h3>Burger 1</h3>
+                <p class="description">This is a cat burger our special.</p>
+                <p class="price">$9.99</p>
+                <div class="quantity">
+                    <button onclick="changeQty(0, -1)">-</button>
+                    <span id="qty0">1</span>
+                    <button onclick="changeQty(0, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(0)">
+                        Add to cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/Burger2.jpg" alt="Burger With tomato">
+                <h3>Burger 2</h3>
+                <p class="description">This is a tomatonator burger special.</p>
+                <p class="price">$7.99</p>
+                <div class="quantity">
+                    <button onclick="changeQty(1, -1)">-</button>
+                    <span id="qty1">1</span>
+                    <button onclick="changeQty(1, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(1)">
+                        Add to cart
+                </button>
+            </div>
+
+        </div>
+
+        </section>
+            
+ 
+        <!-- Cat Sandwich Section -->
+        <section id="catSandwich">
+
+            <h1 class="section-title">Cat Sandwich</h1> 
+            
+            <div class="product-grid">
+  
+            <div class="product-card">
+                <img src="images/Burger1.jpg" alt="A cat Sandwich">
+                <h3>Sandwich 1</h3>
+                <p class="description">This is a cat Sandwich our special.</p>
+                <p class="price">$5.99</p>
+                <div class="quantity">
+                    <button onclick="changeQty(2, -1)">-</button>
+                    <span id="qty2">1</span>
+                    <button onclick="changeQty(2, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(2)">
+                        Add to cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/Burger2.jpg" alt="Sandwich">
+                <h3>Sandwich 2</h3>
+                <p class="description">Sandwich</p>
+                <p class="price">$6.99</p>
+                <div class="quantity">
+                    <button onclick="changeQty(3, -1)">-</button>
+                    <span id="qty3">1</span>
+                    <button onclick="changeQty(3, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(3)">
+                        Add to cart
+                </button>
+            </div>
+
+        </div>
+
+        </section>
+
+
+        <!-- Cat Coffe Section -->
+        <section id="catCoffe">
+
+            <h1 class="section-title">Cat Coffe</h1> 
+            
+            <div class="product-grid">
+  
+            <div class="product-card">
+                <img src="images/Burger1.jpg" alt="A cat Coffe">
+                <h3>Coffe 1</h3>
+                <p class="description">This is a cat Coffe our special.</p>
+                <p class="price">$4.99</p>
+                <div class="quantity">
+                    <button onclick="changeQty(4, -1)">-</button>
+                    <span id="qty4">1</span>
+                    <button onclick="changeQty(4, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(4)">
+                        Add to cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/Burger2.jpg" alt="Coffe">
+                <h3>Coffe 2</h3>
+                <p class="description">Coffe</p>
+                <p class="price">$3.99</p>
+                <div class="quantity">
+                    <button onclick="changeQty(5, -1)">-</button>
+                    <span id="qty5">1</span>
+                    <button onclick="changeQty(5, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(5)">
+                        Add to cart
+                </button>
+            </div>
+
+        </div>
+
+        </section>
+
+
+        <!-- Cat Donut Section -->
+        <section id="catDonut">
+
+            <h1 class="section-title">Cat Donut</h1> 
+            
+            <div class="product-grid">
+  
+            <div class="product-card">
+                <img src="images/Burger1.jpg" alt="A cat Donut">
+                <h3>Donut 1</h3>
+                <p class="description">This is a cat Donut our special.</p>
+                <p class="price">$2.99</p>
+                <div class="quantity">
+                    <button onclick="changeQty(6, -1)">-</button>
+                    <span id="qty6">1</span>
+                    <button onclick="changeQty(6, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(6)">
+                        Add to cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/Burger2.jpg" alt="Coffe">
+                <h3>Donut 2</h3>
+                <p class="description">Donut</p>
+                <p class="price">$1.99</p>
+                <div class="quantity">
+                    <button onclick="changeQty(7, -1)">-</button>
+                    <span id="qty7">1</span>
+                    <button onclick="changeQty(7, 1)">+</button>
+                </div>
+                <button class="add-cart" onclick="addToCart(7)">
+                        Add to cart
+                </button>
+            </div>
+
+        </div>
+
+        </section>
+ 
+
+            <!-- This Is The Footer -->
+            <footer class="footer">
+            
+                <h1>NYAN CAT CAFE</h1>
+                <h2>Created by: Kristin Suarez and Jacob Cantu</h2>
+                <a href="mailto:jacob.cantu14@utrgv.edu" class="btn" target="_blank"><img src="images/feedbackpng.png" alt="Facebook Logo" class="footer-btn"></a>
+                <a href="https://www.youtube.com/watch?v=9J62hGda9BQ" class="btn" target="_blank"><img src="images/instagram_icon.png" alt="Instagram Logo" class="footer-btn"></a>
+            
+                <a href="https://www.youtube.com/watch?v=9J62hGda9BQ" class="btn" target="_blank"><img src="images/tik-tok_icon.png" alt="TikTok Logo" class="footer-btn"></a>
+            
+                <a href="https://www.youtube.com/watch?v=9J62hGda9BQ" class="btn" target="_blank"><img src="images/youtube_icon.png" alt="YouTube Logo" class="footer-btn"></a>
+
+            </footer>
+
+</main>
+</body>
+</html>
